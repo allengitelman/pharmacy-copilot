@@ -1,0 +1,5 @@
+payer,plan,ndc11,rx_count,annual_units,current_supplier
+NY Medicaid,Managed Care A,00093015001,420,12600,PrimaryWholesaler
+NY Medicaid,Managed Care A,55513053010,260,7800,PrimaryWholesaler
+OptumRx,Commercial Saver,00078063905,180,5400,PrimaryWholesaler
+CVS Caremark,Employer Plus,65862042099,145,4350,PrimaryWholesaler

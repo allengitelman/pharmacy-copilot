@@ -1,0 +1,5 @@
+payer,plan,ndc11,estimated_reimbursement,dispensing_fee,observed_claims
+NY Medicaid,Managed Care A,00093015001,4.90,10.00,420
+NY Medicaid,Managed Care A,55513053010,6.50,10.00,260
+OptumRx,Commercial Saver,00078063905,7.20,1.50,180
+CVS Caremark,Employer Plus,65862042099,8.40,1.25,145

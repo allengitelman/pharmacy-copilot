@@ -1,0 +1,9 @@
+supplier_name,supplier_type,ndc11,acquisition_cost,min_order_qty,updated_at
+PrimaryWholesaler,primary,00093015001,3.85,1,2026-04-20
+SecondarySourceOne,secondary,00093015001,3.10,1,2026-04-21
+PrimaryWholesaler,primary,55513053010,5.95,1,2026-04-20
+SecondarySourceOne,secondary,55513053010,5.40,1,2026-04-21
+PrimaryWholesaler,primary,00078063905,6.95,1,2026-04-20
+SecondarySourceTwo,secondary,00078063905,6.10,1,2026-04-21
+PrimaryWholesaler,primary,65862042099,7.20,1,2026-04-20
+SecondarySourceTwo,secondary,65862042099,8.05,1,2026-04-21

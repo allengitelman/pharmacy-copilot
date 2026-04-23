@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pharmacy Copilot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">PM</div>
+          <div>
+            <p class="eyebrow">Pharmacy Copilot</p>
+            <h1>Ask</h1>
+          </div>
+        </div>
+
+        <nav class="nav-tabs" aria-label="Sidebar tabs">
+          <button class="nav-tab active" type="button" data-tab="ask">Ask</button>
+          <button class="nav-tab" type="button" data-tab="filters">Filters</button>
+          <button class="nav-tab" type="button" data-tab="opportunities">Best Deals</button>
+          <button class="nav-tab" type="button" data-tab="payers">Payers</button>
+        </nav>
+
+        <section class="side-panel active" data-panel="ask">
+          <div class="side-card">
+            <p class="side-title">What this does</p>
+            <p class="side-copy">Ask what to buy, who to buy from, and which insurance plan pays best.</p>
+          </div>
+          <div class="side-card">
+            <p class="side-title">Good starter questions</p>
+            <button class="prompt-chip" type="button" data-prompt="What should I buy from secondary?">What should I buy from secondary?</button>
+            <button class="prompt-chip" type="button" data-prompt="Which payer pays the best?">Which payer pays the best?</button>
+            <button class="prompt-chip" type="button" data-prompt="Which NDC has the best margin?">Which NDC has the best margin?</button>
+          </div>
+        </section>
+
+        <section class="side-panel" data-panel="filters">
+          <div class="side-card">
+            <div class="side-head">
+              <p class="side-title">Filters</p>
+              <button id="resetFilters" class="ghost-button" type="button">Reset</button>
+            </div>
+            <label>
+              <span>Payer</span>
+              <select id="payerFilter">
+                <option value="">All payers</option>
+              </select>
+            </label>
+            <label>
+              <span>Plan</span>
+              <select id="planFilter">
+                <option value="">All plans</option>
+              </select>
+            </label>
+            <label>
+              <span>NDC</span>
+              <select id="ndcFilter">
+                <option value="">All NDCs</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="side-panel" data-panel="opportunities">
+          <div class="side-card">
+            <p class="side-title">Best deals</p>
+            <div id="opportunityList" class="stack-list"></div>
+          </div>
+        </section>
+
+        <section class="side-panel" data-panel="payers">
+          <div class="side-card">
+            <p class="side-title">Payers</p>
+            <div id="payerMix" class="stack-list"></div>
+          </div>
+        </section>
+      </aside>
+
+      <main class="main">
+        <section class="composer-stage">
+          <div class="top-copy">
+            <p class="eyebrow">Home</p>
+            <h2>Ask a simple question.</h2>
+            <p class="subcopy">This tool tells you what to buy, where to buy it, and which insurance setup gives you better margin.</p>
+          </div>
+
+          <form id="chatComposer" class="hero-composer">
+            <label class="sr-only" for="chatInput">Ask the copilot</label>
+            <textarea
+              id="chatInput"
+              rows="5"
+              placeholder="Ask anything. Example: Which NDC should I buy for OptumRx?"
+            ></textarea>
+
+            <div class="composer-toolbar">
+              <div class="toolbar-left">
+                <label class="toolbar-select">
+                  <span>Benchmark</span>
+                  <select id="benchmarkSelect">
+                    <option value="mac">MAC reimbursement</option>
+                    <option value="nadac">NADAC</option>
+                    <option value="awc">AWP</option>
+                    <option value="wac">WAC</option>
+                    <option value="observed" selected>Observed paid amount</option>
+                  </select>
+                </label>
+              </div>
+              <div class="toolbar-right">
+                <button class="ghost-pill" id="useTopPrompt" type="button">Use top question</button>
+                <button class="send-button" type="submit">Ask</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section class="answer-stage">
+          <article class="answer-card" id="leadStory"></article>
+          <article class="chat-card">
+            <div id="chatStream" class="chat-stream"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

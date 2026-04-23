@@ -1,0 +1,5 @@
+payer,plan,ndc11,drug_name,status,tier,prior_auth_required,step_therapy_required,quantity_limit
+NY Medicaid,Managed Care A,00093015001,Metformin 500 MG Tablet,preferred,1,false,false,
+NY Medicaid,Managed Care A,55513053010,Rosuvastatin 10 MG Tablet,preferred,1,false,false,
+OptumRx,Commercial Saver,00078063905,Losartan 50 MG Tablet,preferred,1,false,true,30 per 30 days
+CVS Caremark,Employer Plus,65862042099,Amoxicillin 500 MG Capsule,preferred,1,false,false,
